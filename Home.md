@@ -37,6 +37,8 @@ Los ficheros que contiene el directorio [data](https://github.com/shiny-data-sci
 
 ## Estructura del repositorio
 
+El fichero con el PDF que contiene las respuestas se encuentra en el siguiente [directorio](https://github.com/shiny-data-scientist/webscrap_pract_1/tree/master/pdf_respuestas).
+
 Para consultar la estructura del repositorio y cómo instalar el entorno requerido para ejecutar los scripts consulte el [README](https://github.com/shiny-data-scientist/webscrap_pract_1#readme).
 
  
