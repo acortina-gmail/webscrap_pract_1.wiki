@@ -35,6 +35,8 @@ Los ficheros que contiene el directorio [data](https://github.com/shiny-data-sci
    
     Para más información de estos datos consultar la [página](https://www.isciii.es/).
 
+Puede encontrar los ficheros en [Zenodo](http://doi.org/10.5281/zenodo.3749290)
+
 ## Estructura del repositorio
 
 El fichero con el PDF que contiene las respuestas se encuentra en el siguiente [directorio](https://github.com/shiny-data-scientist/webscrap_pract_1/tree/master/pdf_respuestas).
